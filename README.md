@@ -1,8 +1,8 @@
 # Cybersecurity-Utils-SOC
 
 Choose your language / Выберите язык:
-* (English)
-* (Русский)
+* [English](#english)
+* [Русский](#русский)
 
 ---
 
@@ -13,6 +13,8 @@ A curated collection of scripts, utilities, and cheat sheets for Tier 1 SOC Anal
 
 ### Utilities
 * **[ntlm_parser.py](./Utils/ntlm_parser.py)**: A utility for deep parsing of NTLMSSP messages (Type 1, 2, 3) from Base64 or HEX. It automatically finds NTLM signatures inside SPNEGO/GSS-API wrappers, decodes flags, extracts usernames, domains, hostnames, and NTLMv2 responses (including NTProofStr). This tool is essential for network traffic analysis and investigating authentication incidents such as Relay or Pass-the-Hash attacks.
+
+[Images/Screenshot-NTLM-parser.png]
 
 ---
 
